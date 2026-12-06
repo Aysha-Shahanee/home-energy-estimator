@@ -5,7 +5,7 @@
 !/PRIVACY.md
 !/RELEASE_VALIDATION.md
 !/requirements.txt
-!/streamlit_home_energy_color_only.py
+!streamlit_app.py
 !/.streamlit/
 /.streamlit/*
 !/.streamlit/config.toml
