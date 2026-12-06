@@ -1,0 +1,19 @@
+# Allowlist only the release contents.
+/*
+!/.gitignore
+!/README.md
+!/PRIVACY.md
+!/RELEASE_VALIDATION.md
+!/requirements.txt
+!/streamlit_home_energy_color_only.py
+!/.streamlit/
+/.streamlit/*
+!/.streamlit/config.toml
+!/outputs/
+/outputs/*
+!/outputs/recon_no_history_optimization/
+/outputs/recon_no_history_optimization/*
+!/outputs/recon_no_history_optimization/inference_schema.json
+!/outputs/recon_no_history_optimization/selected_no_history_catboost.joblib
+
+RELEASE_VALIDATION.md
